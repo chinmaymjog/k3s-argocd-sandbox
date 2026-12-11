@@ -1,0 +1,8 @@
+# Accepted gitleaks findings. Each line is a finding fingerprint
+# (commit:file:rule:line) that has been checked and is not a live secret.
+#
+# 3ad932e (17 May 2026, initial commit): apps/secrets.yaml held shared local
+# default passwords for the sandbox. The file was removed in d94b7a8, and
+# `make secrets` now builds sandbox-secrets from a local .env and rejects
+# default values.
+3ad932e1c4192ce67e2db41fe1ba681ff7fe9d47:apps/secrets.yaml:kubernetes-secret-yaml:2
