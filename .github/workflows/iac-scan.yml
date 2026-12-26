@@ -2,15 +2,10 @@ name: IaC scan
 
 # Scans the Kubernetes manifests, rendered with kustomize from apps/ and argocd/ with Trivy for
 # misconfigurations. Fails on HIGH/CRITICAL findings; accepted exceptions are listed with
-# justifications in .trivyignore.yaml. Also runs weekly. Not a required
-# check: it is path-filtered on PRs.
+# justifications in .trivyignore.yaml. Also runs weekly. Runs on every
+# PR so it can be a required check.
 on:
   pull_request:
-    paths:
-      - apps/**
-      - argocd/**
-      - .trivyignore.yaml
-      - .github/workflows/iac-scan.yml
   push:
     branches: [main]
   schedule:
