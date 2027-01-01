@@ -84,11 +84,7 @@ The lab is organized into modular stacks:
 | **Automation** | n8n | Low-code workflow automation |
 | **Databases** | PostgreSQL | Stateful data persistence via PVCs |
 
-This is the good-to-get-started set. Want Keycloak, MySQL, Adminer, or
-phpMyAdmin too? Check out the [`advanced`
-branch](https://github.com/chinmaymjog/k3s-argocd-sandbox/tree/advanced)
-- the same lab with those added, plus opt-in ArgoCD Applications for
-each so you don't pay for what you don't want by default.
+This is the good-to-get-started set.
 
 ---
 
