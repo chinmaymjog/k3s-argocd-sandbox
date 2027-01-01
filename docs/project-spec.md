@@ -13,8 +13,7 @@ by ArgoCD.
 - Standardized modular app onboarding through Kubernetes manifests
   under `apps/`.
 - A lean, good-to-get-started default app set (see the README's Stack
-  Catalog) - Keycloak, MySQL, and DB admin UIs live on the `advanced`
-  branch instead of being on by default.
+  Catalog).
 
 ## Non-Goals
 

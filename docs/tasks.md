@@ -19,6 +19,6 @@ record of - this is a working list, not an audit log.
 - [x] Fixed REPO_URL typo and a conflicting ArgoCD sync mode
       (`directory.recurse` vs. Kustomize) (2026-09-15)
 - [x] Trimmed the default app set to core only - Keycloak/MySQL/Adminer/
-      phpMyAdmin moved to the `advanced` branch (2026-09-15)
+      phpMyAdmin removed (2026-09-15)
 - [x] Clean cluster bootstrap and app sync path validated end-to-end
       (2026-06-06)

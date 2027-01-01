@@ -38,8 +38,7 @@ manifests, reconciled by ArgoCD.
 
 - **Decision:** Keep the default app set to what's good to get
   started - ArgoCD, Traefik, Cert-Manager, Postgres, Grafana,
-  Prometheus, n8n. Keycloak and a second DB engine (MySQL, Adminer,
-  phpMyAdmin) live on the `advanced` branch instead.
+  Prometheus, n8n.
   **Why:** A smaller default means fewer workloads, fewer secrets to
   set, and a shorter path from clone to running cluster.
   **Revisit if:** A genuinely common use case needs one of those apps
