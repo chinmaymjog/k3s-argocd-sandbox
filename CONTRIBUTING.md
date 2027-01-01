@@ -48,10 +48,6 @@ AI tools are welcome, with these rules:
 - Never paste credentials, kubeconfigs or cluster details into AI tools, issues or PRs.
 - Low-effort, bulk or off-topic AI-generated PRs and issues may be closed without review.
 
-## Maintainer Automation
-
-The Claude agent GitHub workflow is restricted to the repository owner and has no cluster access. Agent-authored PRs get the same review as any other PR and are never auto-merged. Because ArgoCD syncs `main`, merging a PR deploys it.
-
 ## Security Issues
 
 See [SECURITY.md](SECURITY.md); do not file them as public issues.
